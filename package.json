@@ -18,6 +18,8 @@
   "dependencies": {
     "@google/genai": "^1.25.0",
     "axios": "^1.12.2",
+    "body-parser": "^2.2.0",
+    "cookie-parser": "~1.4.4",
     "dotenv": "^17.2.3",
     "express": "^5.1.0",
     "node-telegram-bot-api": "^0.66.0"

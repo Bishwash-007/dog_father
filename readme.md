@@ -1,10 +1,13 @@
 ## Telegram ChatBot With Gemini API
 
-this one speaks like vito <br>
-Telegram Link <br>
-[@SpaciasBot](https://t.me/SpaciasBot)
+This one speaks like vito corleone <br>
+Will fine-tune soon ...
+
+Telegram Link : <br>
+[@dog_father](https://t.me/kukur_father_bot)
 
 ### To run locally
+
 ---
 
 ```zsh
@@ -15,12 +18,17 @@ npm run dev #or npm start
 ```
 
 ### Setup Environment Variables
+
 ---
 
 get your gemini api key []()<br>
 get your bothfather secret from telegram
 
 ```env
-BOTFATHER_SECRET=
+
+BOT_FATHER_SECRET=
 GEMINI_API_KEY=
+PORT=
+SERVER_URL=
+
 ```

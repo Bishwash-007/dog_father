@@ -1,2 +1,1 @@
-curl -X POST "https://api.telegram.org/bot8035766189:AAGJmlsRKy_iusSpKLVtMNtdoRFAdNvNVCY/setWebhook" \
--d "https://dog-father.vercel.app/webhook"
+curl -X POST "https://api.telegram.org/bot8035766189:AAGJmlsRKy_iusSpKLVtMNtdoRFAdNvNVCY/setWebhook?url=https://dog-father.onrender.com/webhook"

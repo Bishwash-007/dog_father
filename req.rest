@@ -1,2 +1,2 @@
 curl -X POST "https://api.telegram.org/bot8035766189:AAGJmlsRKy_iusSpKLVtMNtdoRFAdNvNVCY/setWebhook" \
--d "url=https://dog-father.vercel.app/webhook"
+-d "https://dog-father.vercel.app/webhook"

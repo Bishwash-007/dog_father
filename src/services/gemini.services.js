@@ -1,5 +1,5 @@
 import ai from '../config/ai.config.js';
-import { systemConfig } from '../prompt/index.js';
+import { systemConfig } from '../prompt/prompt.js';
 
 export async function queryGemini(message) {
   try {
